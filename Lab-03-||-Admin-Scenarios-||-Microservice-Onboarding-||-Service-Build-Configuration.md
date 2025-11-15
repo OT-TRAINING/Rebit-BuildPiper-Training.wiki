@@ -19,7 +19,7 @@ Fill in the required fields:
 2. Click **Load Branches**
 3. Choose the **Branch Name** `training`.
 4. Enter **Build Context** `backend` keeping this scope defines as root scope of the application code under git repository.
-5. Enter **Dockerfile Path** (e.g., `backend/Dockerfile`)
+5. Enter **Dockerfile Path** i.e; `Dockerfile`
 6. Click **Continue** to proceed.
 
 <img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/6a9117e1-68fc-42ca-9a43-7e38198a9add" />
