@@ -17,8 +17,6 @@ By the end of this lab, you will be able to:
 
 # Step-by-Step Process
 
----
-
 ### Step 1: Navigate to the Job Templates Section
 
 1. In the left sidebar, click **Application**.
