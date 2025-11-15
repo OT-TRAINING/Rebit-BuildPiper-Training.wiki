@@ -60,11 +60,11 @@ Cloning is recommended for beginners because it gives you a predefined structure
 
 #### 2. Enter the Template Name
 Type a name for your job template.  
-**Example:** `rebit-training`
+**Example:** `devopsastra-application-extensive-ci`
 
 #### 3. Enter the Template Description
 Provide a short description explaining the purpose of the template.  
-**Example:** `This Job Template is designed for Rebit-Training builds and deployments.`
+**Example:** `This Job Template is designed for training purpose.`
 
 #### 4. View the Supported Job Types
 BuildPiper supports the following job types, which you can configure later inside the template:
@@ -80,7 +80,7 @@ BuildPiper supports the following job types, which you can configure later insid
 
 Once you have entered all the details, click **Save** to create your new Job Template.
 
-![step3](https://github.com/user-attachments/assets/b8154759-50e0-4783-bd9f-6999df7f0060)
+![step3](https://github.com/user-attachments/assets/965248e2-2459-47f5-b677-968310489c14)
 
 ---
 
@@ -88,7 +88,7 @@ Once you have entered all the details, click **Save** to create your new Job Tem
 
 Once you click **Save**, BuildPiper will show a success message confirming that your Job Template has been created.
 
-Your new template (for example: `REBIT-TRAINING`) will now appear in the Job Template list.
+Your new template (for example: `devopsastra-Application-Extensive-CI`) will now appear in the Job Template list.
 
 From here, you can:
 
@@ -99,7 +99,7 @@ From here, you can:
 
 This confirms that your Job Template has been added successfully.
 
-![step4](https://github.com/user-attachments/assets/83cd650b-c62e-41e0-89c7-3f682eac332e)
+![step4](https://github.com/user-attachments/assets/0c657c48-e03f-43a6-ab00-c5357fb0fd1a)
 
 ---
 
@@ -120,7 +120,7 @@ To manage a template:
 
 This allows you to keep your templates clean, updated, and aligned with your CI/CD needs.
 
-![step5](https://github.com/user-attachments/assets/185deb56-1365-4fa4-b41e-6ca9b75dd861)
+![step5](https://github.com/user-attachments/assets/c2a4a70b-4922-4c97-badc-27f74ce833a3)
 
 ---
 
@@ -140,7 +140,7 @@ On this screen, you can:
 
 This canvas helps you understand the complete workflow of your CI/CD process in a clear and structured way.
 
-![step6](https://github.com/user-attachments/assets/8b0d4261-c478-43c0-b24c-c16f837c5bf6)
+![step6](https://github.com/user-attachments/assets/d363591e-b717-4205-ad8a-53033a6f8f93)
 
 ---
 
@@ -180,7 +180,7 @@ You can use this option to:
 
 BuildPiper allows you to visually add and organize steps, making it easy even for beginners to modify the job pipeline.  
 
-![step8](https://github.com/user-attachments/assets/0159c837-1dc6-4134-91ee-3add894d9c41)
+![step8](https://github.com/user-attachments/assets/5d45b26c-e57c-463c-8e94-e15db93bba1c)
 
 ---
 
@@ -314,7 +314,7 @@ These steps appear in sequence after the existing build-related steps (such as `
 
 This confirms that your security scanning steps have been successfully added to the workflow.
 
-![step9-7](https://github.com/user-attachments/assets/24561f9e-a1d9-4204-901d-bd943fe7d840)
+![step9-7](https://github.com/user-attachments/assets/36aafa8a-1da9-4ca9-b4c5-d4fcf0f0e411)
 
 ---
 
@@ -331,7 +331,7 @@ This flexibility helps you design workflows that follow your organization’s De
 
 Just click, drag, and drop the step to your preferred position.
 
-![step9-8](https://github.com/user-attachments/assets/202107b0-55e2-4c42-b7a0-1624b6ecff2d)
+![step9-8](https://github.com/user-attachments/assets/e1338164-c5e7-444f-a76a-83d197e97dfc)
 
 ---
 
@@ -381,7 +381,7 @@ Inside the **Environment Basic Details** window:
 
 Your service environment will now start using the updated Job Template for all future builds and deployments.
 
-![step10-2](https://github.com/user-attachments/assets/f596c109-bc9f-4802-b763-df27faa709b0)
+![step10-2](https://github.com/user-attachments/assets/99fa82ef-acdf-42b3-b99c-e1ef8604b565)
 
 ---
 
