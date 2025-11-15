@@ -13,8 +13,6 @@ By the end of this lab, you will be able to:
 - Assign the completed Job Template to a service environment  
 - Validate your configuration by running a build using the updated template
 
-This hands-on exercise ensures that even a 12th-standard student or a fresher can confidently navigate BuildPiper’s job template system and build secure, reusable CI/CD workflows.
-
 ---
 
 # Step-by-Step Process
