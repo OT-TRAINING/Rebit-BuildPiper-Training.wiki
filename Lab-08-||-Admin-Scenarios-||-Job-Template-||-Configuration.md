@@ -24,14 +24,6 @@ By the end of this lab, you will be able to:
 
 This will open the **Job Template Dashboard**, where all job templates for your application are listed.
 
-In this section, you can:
-
-- **View existing job templates** (for example: `DEVOPSASTRA-APPLICATION-V2`).
-- **See the list of jobs** included in each template (such as `Build Job`, `deploy_Job`, etc.).
-- **Check who last modified the template** and when.
-- **Identify which template is currently set as the default** for the application.
-  
-
 ![step1](https://github.com/user-attachments/assets/bc0f49bf-0a7c-466c-b6a4-43913d10cca3)
 
 ---
@@ -50,29 +42,13 @@ This will open a form where you can start configuring your new template from scr
 
 After clicking **Create New**, a setup window will appear. Here, you will provide the basic information for your new Job Template.
 
-#### 1. Choose a Template to Clone
-Use the toggle button at the top to decide whether you want to **clone an existing default template**.  
-Cloning is recommended for beginners because it gives you a predefined structure to start with.
+- If you select “Yes,” the default template will be cloned. If you select “No,” you will need to choose which template you want to clone. 
 
-#### 2. Enter the Template Name
-Type a name for your job template.  
-**Example:** `devopsastra-application-extensive-ci`
+- Enter the Template Name
 
-#### 3. Enter the Template Description
-Provide a short description explaining the purpose of the template.  
-**Example:** `This Job Template is designed for training purpose.`
+- Enter the Template Description
 
-#### 4. View the Supported Job Types
-BuildPiper supports the following job types, which you can configure later inside the template:
-
-- Build Job  
-- Deploy Job  
-- Promote Job  
-- Rollback Job  
-- API Call Job  
-- Jira Ticket Job  
-- Deploy ConfigMaps Job  
-- Deploy Secrets Job  
+- View the Supported Job Types
 
 Once you have entered all the details, click **Save** to create your new Job Template.
 
@@ -101,20 +77,10 @@ This confirms that your Job Template has been added successfully.
 
 ### Step 5: Manage Existing Job Templates
 
-Each Job Template card shows important details such as:
-
-- **Template Name**
-- **List of Jobs** included in the template (e.g., Build Job, deploy_Job, etc.)
-- **Last Activity** information, including who edited the template
-
-To manage a template:
-
 1. Click the **three-dot menu (⋮)** on the top-right corner of the template card.
 2. Select:
    - **Edit** – to update or modify the template.
    - **Delete** – to remove the template permanently.
-
-This allows you to keep your templates clean, updated, and aligned with your CI/CD needs.
 
 ![step5](https://github.com/user-attachments/assets/c2a4a70b-4922-4c97-badc-27f74ce833a3)
 
@@ -124,45 +90,13 @@ This allows you to keep your templates clean, updated, and aligned with your CI/
 
 After clicking **Edit**, BuildPiper opens the **Job Template Canvas** — a visual editor where you can manage all stages and steps of your template.
 
-On this screen, you can:
-
-- **View all stages** of the Job Template  
-  (e.g., Build Job, Deploy Job, Promote Job, Rollback Job, etc.)
-
-- **View the steps inside each stage**  
-  (e.g., clone_repo, pre hook, build_image, push_image, post hook)
-
-- **Add, remove, or reorder steps** using a simple visual interface
-
 This canvas helps you understand the complete workflow of your CI/CD process in a clear and structured way.
 
 ![step6](https://github.com/user-attachments/assets/d363591e-b717-4205-ad8a-53033a6f8f93)
 
 ---
 
-## Step 7: Explore and Rearrange Steps
-
-Every job stage—such as **Build Job** or **Deploy Job**—includes a predefined collection of steps.  
-From the Job Template Canvas, you can easily:
-
-- **Drag and drop** steps to adjust the execution order  
-- **Add new steps** to extend your workflow  
-- **Remove steps** that are not relevant to your service  
-- Inspect common steps such as:
-  - `clone_repo`
-  - `pre_hook`
-  - `build_image`
-  - `push_image`
-  - `image_cleanup`
-  - `post_hook`
-
-> 💡 **Tip:**  
-> The order of these steps directly impacts how your pipeline behaves.  
-> Always keep dependent steps in the correct sequence (e.g., cloning must occur before building).
-
----
-
-### Step 8: Add New Steps (Optional)
+### Step 7: Add New Steps (Optional)
 
 At the bottom of each job stage, you will see a **+ Add New Step** button.  
 Click this button whenever you want to extend the workflow by adding additional actions.
@@ -176,17 +110,17 @@ You can use this option to:
 
 BuildPiper allows you to visually add and organize steps, making it easy even for beginners to modify the job pipeline.  
 
-![step8](https://github.com/user-attachments/assets/5d45b26c-e57c-463c-8e94-e15db93bba1c)
+![step7](https://github.com/user-attachments/assets/5d45b26c-e57c-463c-8e94-e15db93bba1c)
 
 ---
 
-## Step 9: Add Extensive CI Steps
+## Step 8: Add Extensive CI Steps
 
 After adding new steps in the previous section, we’ll now include additional **security scans** in the Build Job — such as **Trivy** for image scanning and **Gitleaks** for credentials scanning.
 
 ---
 
-### Step 9.1: Search for a Step
+### Step 8.1: Search for a Step
 
 After clicking **Add New Step**, a new window will appear where you can search for the step you want to add.
 
