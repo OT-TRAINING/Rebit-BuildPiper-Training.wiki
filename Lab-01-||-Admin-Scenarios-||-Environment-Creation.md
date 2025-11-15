@@ -21,6 +21,7 @@ By the end of this lab, you’ll know how to:
 ### Step 2: Click + Add Environment
 - To create a new environment, click on the “+ ADD ENVIRONMENT” button located at the center of the Environment Overview screen.
 - In this demo, we will use Dev & QA environment as a Master Type.
+- Select the Master env type now as `DEV`
 
 
 > 💡 **Tip:**  
