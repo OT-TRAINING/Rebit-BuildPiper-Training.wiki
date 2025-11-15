@@ -35,3 +35,83 @@ Note : Still any queries refer to [Lab No 3](https://github.com/OT-TRAINING/Rebi
 
 <img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/e48cd588-0306-4b0a-aa9d-166d08dcfd0c" />
 
+
+### 🚀 Part 3 : Configure Deploy Details of the service.
+- Select the Buildpiper UI option configuring your deployment details.
+- Service Name, this will get auto-pouplated.
+- Deployment Name, this will get auto-pouplated.
+- Select Image Pull Policy – choose between Always.
+- Replicas Count – defines how many instance of your service to run, keep it as default to 1.
+- Now, click on Add Acces Level, `Note: Now the service is frontend, and this has to be publically accessible, the access level would be created in a public manner`
+- Select the type as `Is it Public`
+- Fill the placeholders :
+    - Name : http
+    - Select Ingress : `public-ingress`
+    - URL : <yourteamname.rebit.com>
+    - Expose Path : `/`
+    - Port : 3000
+    - TargetPort : 3000
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/d5ca2876-738f-40d1-a61e-005ebecbec87" />
+
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/7b9af5cc-38a0-453c-b164-6301013f2e2d" />
+
+
+- Select the resource quota as default for both requests and limits.
+- Now, Continue to **Environment variables** Section. As you have to define the endpoint of your backend service to connect to frontend service.
+- Select the option of `Define Raw Key Value Pairs` and define
+    - `BACKEND_URL` : `http://yourteamname-backend-app-dev-yourteamname-dev:8080`
+    **Note : This details you can get in your backend service deployment detail, if any queries ask your instructor`.
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/b3abf2e3-8a5c-4873-adef-b080ff7f7644" />
+
+
+- At last, move to last section and click on **Submit** icon and the deployment details are saved successfully.
+- And your deployment configurations are saved successfully.
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/55544276-7801-4f32-944f-d0ef2558e70d" />
+
+
+### 🚀 Part 4 : Let's trigger the service and get UI accessible.
+- Click on the **Build Icon** and use option `Trigger Build & Deploy`.
+
+<img width="1463" height="752" alt="Screenshot 2025-11-15 at 5 14 54 PM" src="https://github.com/user-attachments/assets/4a629cda-3b10-43cb-a42a-20c295234340" />
+
+- Check the logs section using Log icon and Deployment in action using Monitoring Analytics option.
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/dcc801bf-4b5c-4d80-af8c-c43c43099d0f" />
+
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/f9d8e142-5344-4234-8fe3-bb967042df04" />
+
+
+- Now to access your application, lets take your URL and map with external domain to access it on browser
+- Open your `/etc/hosts` file, in your local system and add below lines.
+`
+13.127.92.9 <yourteamname>.rebit.com
+13.204.96.60 <yourteamname>.rebit.com
+`
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/be1f8105-b1fc-4d76-88e3-5f40d2c7724f" />
+
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/58bed1e0-88f3-456d-97ed-2e07c6621c86" />
+
+
+
+
+🎯 **Outcome:** Your frontend service is now live, containerized, and running in a Kubernetes environment via BuildPiper and you can access E2E application.
+
+
+---
+
+**Author:** BuildPiper Training Team
+  
+**Lab Type:** Frontend Module
+
+**Module:** Complete CI/CD
+
+    
+
+
