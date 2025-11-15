@@ -54,6 +54,8 @@ Click on the **Build Icon** to start the build process for your microservice, as
 This triggers the CI/Build Operation and initiates the Docker image build process
 
 <img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/698f3da2-1d13-40c8-a050-da412cb2b513" />
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/700e74eb-8c72-4c0e-8628-f9cdd6faf634" />
+
 
 ---
 
