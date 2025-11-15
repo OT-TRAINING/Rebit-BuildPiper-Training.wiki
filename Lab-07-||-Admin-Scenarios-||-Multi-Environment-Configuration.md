@@ -46,3 +46,37 @@ By the end of this session, you’ll have one service configured and build-ready
 
 <img width="1463" height="796" alt="image" src="https://github.com/user-attachments/assets/aadc67dc-4cd2-48b1-965c-35342da8674c" />
 
+### 🚀 Part 3 : Cloning and configuring Build Details
+
+- Click on “CONFIGURE BUILD” to begin defining build details for this environment.
+- Will see the Clone Environment Configuration window.
+- Select an existing environment `Dev` from the dropdown.
+- Click Next to proceed.
+- Since the configuration was cloned, most settings are already filled.
+- Choose the target branch `training`.
+- Verify the Build Context and Dockerfile Path (usually remain unchanged)
+- Click Continue and `Submit` the build configuration.
+
+<img width="1463" height="747" alt="image" src="https://github.com/user-attachments/assets/91ba8b6e-54ec-4054-b940-381b51ff5c57" />
+
+<img width="1463" height="747" alt="image" src="https://github.com/user-attachments/assets/9f9084a3-18b9-4917-8089-d4e4ef119fa4" />
+
+
+### 🚀 Part 4 : Cloning and configuring Deploy Details
+
+- Click on “CONFIGURE DEPLOY” to begin defining deploy details for this environment.
+- Will see the Clone Environment Configuration window.
+- Select an existing environment `Dev` from the dropdown.
+- Click Next to proceed.
+- Since the configuration was cloned, most settings are already filled.
+- Verify the resource constraints.
+- Click Continue till the last section and `Submit` the deploy configuration.
+
+
+<img width="1463" height="747" alt="image" src="https://github.com/user-attachments/assets/c788fe22-47b2-4c3d-80ba-2ea68288cba3" />
+<img width="1463" height="747" alt="image" src="https://github.com/user-attachments/assets/db94d3f7-dd21-4b2a-9450-7e3e9855302b" />
+
+
+
+
+
