@@ -77,6 +77,29 @@ By the end of this session, you’ll have one service configured and build-ready
 <img width="1463" height="747" alt="image" src="https://github.com/user-attachments/assets/db94d3f7-dd21-4b2a-9450-7e3e9855302b" />
 
 
+### 🚀 Part 4 : Trigger Build And Deploy for the QA environment
 
+- Trigger Build and Deploy Icon under Build Icon.
+
+<img width="1463" height="747" alt="image" src="https://github.com/user-attachments/assets/6fe4b3f4-fd18-47c3-a383-061a41a70408" />
+
+
+🎯 Outcome:
+You’ve enabled multiple development and testing environments under one microservice, supporting multi-environment CI/CD flow.
+
+---
+
+## 💡 Tips for Students
+- Always clone from a working environment `Dev` to ensure consistency.
+- Maintain separate Git branches per environment for better CI/CD isolation.
+- Keep registry names consistent across environments to avoid image conflicts.
+- Use Manual Build and Deploy until automation is verified.
+
+---
+
+
+Author: BuildPiper Training Team
+Lab Type: Admin Configuration Lab
+Module: Multi-Environment Setup Workflow
 
 
