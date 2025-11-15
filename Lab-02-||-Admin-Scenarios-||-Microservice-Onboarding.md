@@ -45,7 +45,7 @@ This lab demonstrates how to onboard a new microservice in BuildPiper.
 
 ---
 
-### Step 7: Verify your Service
+### Step 6: Verify your Service
 - Here you will see newly created service on the service overview landing page
 
 <img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/d95129d3-e9f2-4e3f-b1e6-476b792e9ddf" />
