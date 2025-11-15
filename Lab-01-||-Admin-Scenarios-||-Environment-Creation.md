@@ -15,7 +15,7 @@ By the end of this lab, you’ll know how to:
 - From the BuildPiper dashboard, select your target application i.e; `<team-name>-application`.
 - Once selected the application, navigate to the Environment Overview section.
 
-<img width="1463" height="662" alt="Screenshot 2025-11-15 at 1 18 56 PM" src="https://github.com/user-attachments/assets/cca4f098-cb25-47c2-b74e-6747401ae44c" />
+<img width="2163" height="662" alt="Screenshot 2025-11-15 at 1 18 56 PM" src="https://github.com/user-attachments/assets/cca4f098-cb25-47c2-b74e-6747401ae44c" />
 
 
 ### Step 2: Click + Add Environment
@@ -26,7 +26,7 @@ By the end of this lab, you’ll know how to:
 > 💡 **Tip:**  
 > Usually, teams start with a DEV environment first to test deployments before moving to QA or PROD.
 
-<img width="1463" height="662" alt="Screenshot 2025-11-15 at 1 18 56 PM" src="https://github.com/user-attachments/assets/e8501f99-6dbc-4253-9f87-dfbcc0b98ec8" />
+<img width="2163" height="662" alt="Screenshot 2025-11-15 at 1 18 56 PM" src="https://github.com/user-attachments/assets/e8501f99-6dbc-4253-9f87-dfbcc0b98ec8" />
 
 
 ---
@@ -113,7 +113,7 @@ You can:
 Use the **search bar** at the top of the Environment Overview to quickly find an environment by name (e.g., typing “dev” or “qa”).
 
 
-<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/4f0241e3-f99a-49f9-a7a7-f9d5b92957b3" />
+<img width="2163" height="752" alt="image" src="https://github.com/user-attachments/assets/4f0241e3-f99a-49f9-a7a7-f9d5b92957b3" />
 ---
 
 # ✅ Final Result
