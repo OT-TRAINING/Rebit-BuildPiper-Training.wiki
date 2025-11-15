@@ -1,7 +1,7 @@
 ## 🎯 Objective
 This lab demonstrates how to configure MicroService **Deploy Details (CD)** on Buildpiper for the onboarded service.
 
-# 🚀 Part 2: Deployment Configuration (CD)
+## 🚀 Part 2: Deployment Configuration (CD)
 
 ### Step 1: Access Deployment Tab
 
@@ -61,7 +61,7 @@ This ensures balanced resource utilization and avoids cluster strain.
 
 ---
 
-## Step 5: Trigger Deployment
+### Step 4: Trigger Deployment
 After successful configuration, click the **Deploy Icon** to start your deployment pipeline. 
  
 BuildPiper Deploy Job will perform below actions :
@@ -94,8 +94,8 @@ By the end of this lab, you will:
 
 | Step | Action | Description |
 |------|---------|-------------|
-| 1–4 | Deploy Configuration | Configure deployment, access, resources |
-| 5 | Deployment Trigger | Deploy service and verify status |
+| 1–3 | Deploy Configuration | Configure deployment, access, resources |
+| 4 | Deployment Trigger | Deploy service and verify status |
 
 ---
 
