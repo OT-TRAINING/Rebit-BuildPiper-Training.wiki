@@ -90,6 +90,10 @@ This opens a pop-up window titled **Trigger a New Build**.
 
 ## Step 5: Start the Build
 
+Once you click on Build Icon a build window opens
+
+<img width="1366" height="575" alt="image" src="https://github.com/user-attachments/assets/ef67ef65-0729-4253-b449-4753327655d3" />
+
 Inside the build window, fill in these fields:
 
 - **Enter Tag:** (Optional) – Provide a tag name for your build.  
@@ -104,7 +108,11 @@ When ready, click **Trigger Build** to start building your microservice.
 
 ## Step 6: Monitor the Build Progress
 
-Once triggered, you’ll see **Last Build Details** showing live progress.
+Once Build starts click on refresh icon as shown in below image to check the live task status perform in your CI.
+<img width="1366" height="575" alt="image" src="https://github.com/user-attachments/assets/76516aa1-a12b-460e-9913-46bf9588bf5e" />
+
+
+Once CI Completed, In **Last Build Details** section showing all the step performed in Build.
 
 The build includes these steps:
 
