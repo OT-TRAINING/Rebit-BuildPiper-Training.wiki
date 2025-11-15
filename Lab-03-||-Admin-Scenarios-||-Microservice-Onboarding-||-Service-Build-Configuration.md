@@ -18,7 +18,7 @@ Fill in the required fields:
 1. Select your **Git Repository URL**, i.e; `rebit-training-repo`.
 2. Click **Load Branches**
 3. Choose the **Branch Name** `training`.
-4. Enter **Build Context** `.` keeping this scope defines as root scope of the git repository.
+4. Enter **Build Context** `backend` keeping this scope defines as root scope of the application code under git repository.
 5. Enter **Dockerfile Path** (e.g., `backend/Dockerfile`)
 6. Click **Continue** to proceed.
 
@@ -82,4 +82,4 @@ By the end of this lab, you will:
 
 **Author:** BuildPiper Training Team  
 **Lab Type:** Admin Configuration Lab  
-**Module:** Build & Deploy Workflow  
+**Module:** Build Workflow  
