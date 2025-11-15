@@ -27,4 +27,11 @@ Note : Still any queries refer to [Lab No 2](https://github.com/OT-TRAINING/Rebi
 - Enter Build Context `frontend` keeping this scope defines as root scope of the application code under git repository.
 - Enter Dockerfile Path i.e; Dockerfile
 - Click Continue to proceed.
-- Finally, Click **Submit** to finalize the build configuration
+- Finally, Click **Submit** to finalize the build configuration.
+
+Note : Still any queries refer to [Lab No 3](https://github.com/OT-TRAINING/Rebit-BuildPiper-Training/wiki/Lab-03-%7C%7C-Admin-Scenarios-%7C%7C-Microservice-Onboarding-%7C%7C-Service-Build-Configuration) or ask your instructor.
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/c2f48a3f-7157-4384-bc16-45ac57643cb2" />
+
+<img width="1463" height="752" alt="image" src="https://github.com/user-attachments/assets/e48cd588-0306-4b0a-aa9d-166d08dcfd0c" />
+
