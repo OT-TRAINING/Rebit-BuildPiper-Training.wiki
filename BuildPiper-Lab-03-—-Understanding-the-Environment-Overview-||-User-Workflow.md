@@ -13,7 +13,7 @@ You’ll learn how to explore environments (DEV, QA, STAGING, PROD), view resour
   Each environment card displays:
   - **Cluster Name**
   - **Namespace**
-  - **Type (e.g., DEV, STAGE, PROD)**
+  - **Enviroment Type (e.g., DEV, UAT, STAGE, PROD)**
   - **Vault Token & Sonar status**
   - **Associated Service**
   - **Registry details**
@@ -45,7 +45,8 @@ This page visualizes **resource utilization** and high-level environment health 
 
 Scroll down to see the **Top 3 Services with Highest CPU/Memory Usage** and other details
 
-<img width="1364" height="567" alt="image" src="https://github.com/user-attachments/assets/6e47ef8e-7f4e-47bf-b476-b4361b9e618b" />
+<img width="1366" height="572" alt="image" src="https://github.com/user-attachments/assets/cd478504-ecda-4009-963d-9fa272075055" />
+
 ---
 
 ## Step 4: Check Associated Services
