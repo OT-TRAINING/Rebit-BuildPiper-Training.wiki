@@ -107,7 +107,7 @@ In the **Stage Details** popup:
 Click **Add New Job** under the QA-Deploy stage.  
 This defines how and where the approved artifact will be deployed.
 
-![step8](https://github.com/user-attachments/assets/06d9e3a2-2153-4916-a190-048eeadc76ec)
+![step8](https://github.com/user-attachments/assets/2e537a15-c5ee-439a-aec1-701940f36d32)
 
 ---
 
@@ -118,7 +118,7 @@ Fill out the **Job Form**:
 | Field | Description |
 |--------|-------------|
 | **Job Type** | `Deploy` |
-| **To Environment** | Select your target environment (e.g., `astra-qa`) |
+| **To Environment** | Select your target environment (e.g., `devopsastra-qa`) |
 | **Services** | Choose specific services or “All” |
 | **Artifact Source** | `Generated` |
 | **Deployment Strategy** | Choose `Rolling` or `Canary` |
@@ -127,7 +127,7 @@ Click **Add** to save the job.
 
 > 🧩 *Hint:* Rolling deployments ensure smooth transition; Canary helps validate changes on a subset of instances first.
 
-![step9](https://github.com/user-attachments/assets/171a14f3-9965-4d9e-b0ce-e38fd58d31e8)
+![step9](https://github.com/user-attachments/assets/c2a12e68-778e-4f52-ba3b-ec74caf4aa6d)
 
 ---
 
@@ -137,7 +137,7 @@ Once both stages and jobs are configured, click **Save Workflow** (top-right cor
 
 This commits your CAB pipeline design, enabling you to run change-controlled promotions and deployments.
 
-![step10](https://github.com/user-attachments/assets/889dbcf4-14a4-4e36-befa-8c8d590a69b4)
+![step10](https://github.com/user-attachments/assets/92c0d642-646a-48e3-a019-244889fa72ac)
 
 ---
 
