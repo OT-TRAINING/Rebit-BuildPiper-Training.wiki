@@ -2,15 +2,15 @@
 
 This lab is designed to help beginners understand how to create, configure, and apply **Job Templates** in BuildPiper.  
 
-By the end of this lab, you will be able to:
+= Lab Overview: Job Templates in BuildPiper =
 
-- Create a new **Job Template** from scratch or by cloning an existing one  
-- Explore predefined job stages and understand how they fit into the CI/CD workflow  
-- Visually manage and reorder job steps using the **Job Template Canvas**  
-- Add additional DevSecOps steps like **Trivy** and **Gitleaks**  
-- Edit, delete, or reorder stages and steps to match your application needs  
-- Assign the completed Job Template to a service environment  
-- Validate your configuration by running a build using the updated template
+* Create a Job Template from scratch or clone one.
+* Explore predefined stages in the CI/CD workflow.
+* Manage and reorder steps using the Job Template Canvas.
+* Add DevSecOps steps like Trivy and Gitleaks.
+* Edit or reorder stages and steps as needed.
+* Assign the Job Template to a service environment.
+* Validate by running a build with the updated template.
 
 ---
 
