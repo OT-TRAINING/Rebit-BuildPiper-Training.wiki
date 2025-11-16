@@ -1,7 +1,6 @@
 ## 🎯 Objective
 
 This lab is designed to help beginners understand how to create, configure, and apply **Job Templates** in BuildPiper.  
-A Job Template defines the sequence of actions—such as build, scan, push, deploy, promote, and rollback—that power your CI/CD pipeline.
 
 By the end of this lab, you will be able to:
 
@@ -268,7 +267,6 @@ Just click, drag, and drop the step to your preferred position.
 ## Step 10: Apply the New Job Template to an Environment
 
 After finalizing your Job Template, the next step is to **assign it to a service environment**.  
-This ensures your application uses the updated build and deployment workflow during CI/CD execution.
 
 You will now navigate to your service configuration and update the environment settings to use the newly created Job Template.
 
@@ -295,20 +293,11 @@ This will open the environment settings where you can assign your newly created 
 ### Step 10.2: Select the New Job Template
 
 Inside the **Environment Basic Details** window:
-
-1. **Select Environment** – Choose the environment where this template should be applied  
-   *(Example: `devopsastra-dev`)*
-
+1. **Select Environment** – Choose the environment where this template should be applied
 2. **Select Push Registry** – Choose your image registry  
-   *(Example: `bp-nexus`)*
-
 3. Scroll down to **Select Job Template**
-
 4. Open the dropdown list and choose your newly created Job Template  
-   *(Example: `REBIT-TRAINING`)*
-
 5. Click **Save & Continue** to apply the change.
-
 Your service environment will now start using the updated Job Template for all future builds and deployments.
 
 ![step10-2](https://github.com/user-attachments/assets/99fa82ef-acdf-42b3-b99c-e1ef8604b565)
@@ -317,18 +306,15 @@ Your service environment will now start using the updated Job Template for all f
 
 # ✅ Final Result
 
-You have now successfully completed the end-to-end configuration of a secure and customized Job Template in BuildPiper. This workflow has enabled you to:
+You have now successfully completed the end-to-end configuration of a secure and customized Job Template in BuildPiper. 
 
-- Create and configure a custom **Job Template**
-- Add advanced security scanning steps, including:
-  - **Trivy Image Scanning**
-  - **Gitleaks Credentials Scanning**
-- Validate and visualize all steps in the **Job Template Canvas**
-- Optimize execution flow through **drag-and-drop reordering**
-- Apply your newly created Job Template to a live **service environment**
+Now Run Build Job to validate - New Steps running or not?
 
-With this setup, your BuildPiper pipeline is now enhanced with **DevSecOps-ready automation**, seamlessly integrating source-code and image vulnerability scanning into the build lifecycle.  
-This ensures stronger security posture, reduced risk exposure, and improved compliance — all without manual intervention.
+![alt](https://github.com/user-attachments/assets/d7e81bbd-5fc2-4d6f-be07-5bb73a4f1317)
+.
+![alt](https://github.com/user-attachments/assets/ba7542b1-ba97-46df-bc78-f6293780986a)
+.
+![alt](https://github.com/user-attachments/assets/0c9087da-67bd-4cec-a180-393ff6fb97dc)
 
 ---
 
@@ -346,38 +332,19 @@ This ensures stronger security posture, reduced risk exposure, and improved comp
 | 8 | Add Custom Step | Extend the template workflow |
 | 9 | Add Security Scanning Steps | Insert and configure **Trivy** & **Gitleaks** |
 | 10 | Apply Template to Environment | Assign the updated template to an environment for execution |
+| 11 | Final Result | validate new steps will run or not |
 
 ---
-
-# 💡 Tips for Students
-
-- 🧠 **Clone before you create:**  
-  Start by cloning a default or proven template. This minimizes dependency gaps and ensures you have a functional baseline.
-
-- 🔍 **Adopt a security-first mindset:**  
-  Integrate scanning tools like **Trivy** and **Gitleaks** early in the build cycle. Catching vulnerabilities pre-deployment saves time and reduces risk.
-
-- 🧱 **Maintain a logical job flow:**  
-  A recommended sequence is:  
-  **clone → scan → build → push → deploy**
-
-- ⚙️ **Use clear and consistent naming:**  
-  Choose meaningful names such as `rebit-training-v2` or `ci-secure-pipeline` so templates are easy to identify later.
-
-- 🧩 **Validate workspace paths:**  
-  Always double-check workspace configurations (e.g., `/bp/workspace`) when setting up scanning steps. Incorrect paths lead to failed executions.
-
-- 🧭 **Prioritize reusability:**  
-  One well-structured Job Template can support multiple environments. Maintain a “golden template” for each type of service.
-
-- 🔁 **Test after applying changes:**  
-  Once you link a modified template to an environment, run a manual build to ensure the new steps execute as expected.
-
-- 🧾 **Leverage YAML Mode for insight:**  
-  Switch to **YAML View** to understand the underlying configuration. This is extremely helpful for troubleshooting or version control.
-
-- 🚀 **Iterate continuously:**  
-  As your CI/CD maturity grows, enhance your pipeline by adding new scanning, reporting, or validation tools.
+== Key Guidelines ==
+* **Clone first:** Use a proven template to avoid setup issues.
+* **Scan early:** Run Trivy and Gitleaks before building.
+* **Follow the flow:** clone → scan → build → push → deploy
+* **Name clearly:** Use meaningful, consistent identifiers.
+* **Validate paths:** Ensure workspace paths (e.g. /bp/workspace) are correct.
+* **Design for reuse:** Maintain a golden template for multiple environments.
+* **Test after changes:** Run a manual build to verify updates.
+* **Use YAML view:** Helpful for debugging and understanding config.
+* **Keep improving:** Add new checks and tools as the pipeline matures.
 
 ---
 
