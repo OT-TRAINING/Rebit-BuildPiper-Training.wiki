@@ -106,7 +106,7 @@ Fill out the job configuration as shown:
 
 ---
 
-## 💡 Step 11: Save the Pipeline Workflow
+## 💡 Step 9: Save the Pipeline Workflow
 
 Once `Build` stages are created and configured, click on:
 > **Save Workflow**
