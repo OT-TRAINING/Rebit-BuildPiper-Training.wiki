@@ -43,7 +43,7 @@ Under the `Deploy` stage, click **Add New Job** and configure the deployment det
 .
 ![Deploy Job Configuration](https://github.com/user-attachments/assets/3fd674d8-fd7c-474d-842d-1b066cec2135)
 .
-![alt](https://github.com/user-attachments/assets/68f530dc-20e5-41dc-a022-7408e73bc32c)
+![alt](https://github.com/user-attachments/assets/91fd6255-d183-4a27-9f15-160d9a285d0a)
 .
 ![alt](https://github.com/user-attachments/assets/801dd634-6368-416e-a85f-c5fb7ffd9891)
 
