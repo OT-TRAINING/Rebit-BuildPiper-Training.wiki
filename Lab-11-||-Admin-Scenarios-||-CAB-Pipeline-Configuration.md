@@ -1,7 +1,6 @@
 ## 🎯 Objective
 
 In this lab, we’ll configure a **CAB (Change Advisory Board) Pipeline** in BuildPiper.  
-This pipeline is designed **after CI/CD** and focuses on introducing **approval-based stages** that ensure governance and controlled deployments.
 
 You’ll learn how to:
 - Edit or create a new pipeline
