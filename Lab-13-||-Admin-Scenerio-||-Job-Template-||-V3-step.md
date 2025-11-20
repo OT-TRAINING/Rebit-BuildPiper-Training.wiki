@@ -113,6 +113,8 @@ Submit the details.
 ---
 
 ### Step 12: Trigger Deploy
- 
+
+<img width="2940" height="1606" alt="image" src="https://github.com/user-attachments/assets/a0eefb41-f208-41d7-8910-5cd7583d378a" />
+<img width="719" height="393" alt="image" src="https://github.com/user-attachments/assets/016eb6c9-58c6-44ef-9520-732b6bf244a8" />
 
 
