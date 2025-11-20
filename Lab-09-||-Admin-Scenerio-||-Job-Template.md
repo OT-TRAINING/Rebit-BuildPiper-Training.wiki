@@ -6,14 +6,11 @@ This document outlines the current Rebit build scenario, where the Java applicat
 
 # Step-by-Step Process
 
----
-
 ### Step 1: Manage Existing Job Templates
 
 1. Click the **three-dot menu (⋮)** on the top-right corner of the template card.
 2. Select:
    - **Edit** – to update or modify the template.
-
 <img width="1366" height="571" alt="image" src="https://github.com/user-attachments/assets/2730a75b-4bb5-4038-9836-db4dc016b664" />
 
 ---
@@ -23,7 +20,6 @@ This document outlines the current Rebit build scenario, where the Java applicat
 After clicking **Edit**, BuildPiper opens the **Job Template Canvas** — a visual editor where you can manage all stages and steps of your template.
 
 This canvas helps you understand the complete workflow of your CI/CD process in a clear and structured way.
-
 <img width="1357" height="566" alt="image" src="https://github.com/user-attachments/assets/704091b4-203d-4022-8f46-b73cc320b02d" />
 
 ---
@@ -31,14 +27,13 @@ This canvas helps you understand the complete workflow of your CI/CD process in 
 ## Step 3: Add Maven Steps
 
 Search for Maven_Step and Clcik on Maven_Step and fill the required details:
-
 <img width="1366" height="582" alt="image" src="https://github.com/user-attachments/assets/b4d94bb0-d8a6-443c-b40a-fb7dfd31b8c2" />
 
+---
 
-**INSTRUCTION** - Mvn command to build the code
-**JAVA_VERSION** – Specify the Java version required to compile the project.
-**MAVEN_VERSION** – Provide the Maven version compatible with the selected Java version.
-
+* **INSTRUCTION** - Mvn command to build the code
+* **JAVA_VERSION** – Specify the Java version required to compile the project.
+* **MAVEN_VERSION** – Provide the Maven version compatible with the selected Java version.
 <img width="1364" height="567" alt="image" src="https://github.com/user-attachments/assets/60710412-f3e5-4340-8cc7-1e3f6382e065" />
 
 ---
