@@ -1,6 +1,6 @@
 ## 🎯 Objective
 
-To provide an overview of the V3 Job Template in BuildPiper and explain how to configure and use V3 steps effectively.
+To provide an overview of V3 Job Template in BuildPiper and explain how to configure and use V3 steps effectively.
 
 # Step-by-Step Process
 
@@ -38,13 +38,14 @@ Steps in Build job section.
 
 ---
 
-### Step 4: Go to Deploy Job setion and remove **k8 deploy** step 
+### Step 4: Go to Deploy Job section and remove **k8 deploy** step 
 <img width="1090" height="480" alt="image" src="https://github.com/user-attachments/assets/ed491548-11d1-4f7a-b4de-f5a0f09dc8b5" />
 
 ---
 
 ### Step 5: Add **Secure_Copy_V3** and **Remote_Process_V3** step with the required details as shown in below image.
-Leave all the placeolder empty that will pass at te run time.
+
+* Leave all the placeolder empty that will pass at te run time.
 
 <img width="1366" height="583" alt="image" src="https://github.com/user-attachments/assets/c9ddfcc3-48c3-4cb5-87d5-349ba4ff9d3f" />
 
@@ -86,7 +87,7 @@ Leave all the placeolder empty that will pass at te run time.
 
 ---
 ### Step 10:
-Fill the require deatils as shoen in below image:
+Fill the require details as shown in below image:
 
 <img width="1365" height="550" alt="image" src="https://github.com/user-attachments/assets/d3307573-e1b6-434f-880f-767865eef046" />
 
