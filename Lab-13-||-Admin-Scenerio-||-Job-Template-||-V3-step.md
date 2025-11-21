@@ -18,7 +18,7 @@ To provide an overview of V3 Job Template in BuildPiper and explain how to confi
 
 <img width="1363" height="587" alt="image" src="https://github.com/user-attachments/assets/390257fe-7fe6-4611-859d-33765c6c5851" />
 
-Resultnat Job template:
+### Resultnat Job template:
 
 <img width="554" height="571" alt="image" src="https://github.com/user-attachments/assets/4c7bf555-420d-4df8-8bb2-3962a385766a" />
 
