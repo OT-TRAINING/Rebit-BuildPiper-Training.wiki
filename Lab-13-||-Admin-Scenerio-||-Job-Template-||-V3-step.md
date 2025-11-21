@@ -22,11 +22,12 @@ Resultnat Job template:
 
 <img width="554" height="571" alt="image" src="https://github.com/user-attachments/assets/4c7bf555-420d-4df8-8bb2-3962a385766a" />
 
-### Step 3: Click on Build job and delete 
+### Step 3: Click on Build job and delete the below steps
 * VM cmd execute
 * build_image
 * push_image
-step from the Build job section and add
+
+### Add the below steps
 
 * Gitleaks Creds Scanning
 * Maven_Step_V3
