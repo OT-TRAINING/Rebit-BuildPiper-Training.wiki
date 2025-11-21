@@ -96,12 +96,11 @@ Fill the require details as shown in below image:
 <img width="1366" height="582" alt="image" src="https://github.com/user-attachments/assets/878b20ce-bba9-47c9-af9b-a648a1c92102" />
 
 Fill **Remote_Process_V3** stage details as shown below:
-
 <img width="1366" height="577" alt="image" src="https://github.com/user-attachments/assets/3b0339a9-c3dd-4718-a556-36f739bc43a6" />
 <img width="1366" height="569" alt="image" src="https://github.com/user-attachments/assets/cda038bc-19cb-4e96-9f82-ff9c9ecebb64" />
 <img width="1366" height="605" alt="image" src="https://github.com/user-attachments/assets/65b7c7e1-7d78-4aee-aa74-8b90314860a1" />
 
-Submit the details.
+* Submit the details.
 <img width="1366" height="594" alt="image" src="https://github.com/user-attachments/assets/0448cf7f-21d9-49b6-bde1-2f50d5e2b563" />
 
 ---
@@ -113,7 +112,7 @@ Submit the details.
 
 ---
 
-### Step 12: Trigger Deploy
+### Step 12: Trigger **Deploy**
 
 <img width="2940" height="1606" alt="image" src="https://github.com/user-attachments/assets/a0eefb41-f208-41d7-8910-5cd7583d378a" />
 <img width="719" height="393" alt="image" src="https://github.com/user-attachments/assets/016eb6c9-58c6-44ef-9520-732b6bf244a8" />
